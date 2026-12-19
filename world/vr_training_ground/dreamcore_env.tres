@@ -1,58 +1,61 @@
 [gd_resource type="Environment" load_steps=2 format=3 uid="00000000000000000000000000000002"]
 
-background/color = Color(0.15, 0.12, 0.22, 1.0)
-background/energy=1.0
+# Death Stranding-inspired surreal environment
+# Muted, desaturated palette with volumetric fog and mysterious atmosphere
+
+background/color = Color(0.12, 0.14, 0.18, 1.0)
+background/energy=0.6
 ambient_light/source=1
-ambient_light/color = Color(0.35, 0.38, 0.5, 1.0)
-ambient_light/energy=0.35
+ambient_light/color = Color(0.25, 0.28, 0.35, 1.0)
+ambient_light/energy=0.4
 ambient_light/sampler_sky_custom_exposure=0.0
 
 fog/enabled=true
-fog/color = Color(0.25, 0.22, 0.35, 1.0)
-fog/sun_color = Color(1.0, 0.95, 0.85, 1.0)
-fog/depth_begin=2.0
-fog/depth_end=60.0
+fog/color = Color(0.18, 0.20, 0.26, 1.0)
+fog/sun_color = Color(0.8, 0.85, 0.9, 1.0)
+fog/depth_begin=1.0
+fog/depth_end=80.0
 fog/height=0.0
 fog/height_density=0.0
 fog/directional_light_combined=true
 
-# Volumetric-style layered fog via density + height
+# Heavy volumetric fog for surreal, Timefall-like atmosphere
 fog/volumetric_fog_enabled=true
-fog/volumetric_fog_light_emission=1.0
+fog/volumetric_fog_light_emission=0.8
 fog/volumetric_fog_noise_enabled=true
-fog/volumetric_fog_noise_amplitude=0.15
-fog/volumetric_fog_noise_speed=0.05
-fog/volumetric_fog_noise_detail=0.8
-fog/volumetric_fog_noise_light_multiplier=1.5
+fog/volumetric_fog_noise_amplitude=0.25
+fog/volumetric_fog_noise_speed=0.03
+fog/volumetric_fog_noise_detail=1.2
+fog/volumetric_fog_noise_light_multiplier=1.8
 
-# Glow / bloom
+# Subtle glow/bloom — ethereal but not overwhelming
 glow/enabled=true
-glow/levels=PackedFloat32Array(1.0, 0.8, 0.6, 0.4)
-glow/intensity=0.35
-glow/bloom_threshold=0.7
-glow/bloom_blur_passes=4
-glow/bloom_intensity=0.6
+glow/levels=PackedFloat32Array(1.0, 0.6, 0.4, 0.25)
+glow/intensity=0.25
+glow/bloom_threshold=0.85
+glow/bloom_blur_passes=5
+glow/bloom_intensity=0.45
 
-# SSAO
+# SSAO for grounding surreal objects
 ssao/enabled=true
-ssao/radius=1.2
-ssao/max_distance=20.0
-ssao/bias=0.002
-ssao/light_affect=0.4
+ssao/radius=1.5
+ssao/max_distance=25.0
+ssao/bias=0.0025
+ssao/light_affect=0.5
 ssao/horizontal_blur_enabled=true
 ssao/vertical_blur_enabled=true
-ssao/quality=3
-ssao/color=Color(0.05, 0.05, 0.08, 1.0)
-ssao/range=32.0
+ssao/quality=4
+ssao/color=Color(0.08, 0.08, 0.12, 1.0)
+ssao/range=40.0
 
-# Tonemapping
-tonemap/mode=2  # ACES
-tonemap/exposure=1.0
-tonemap/white=6.0
-tonemap/contrast=1.1
+# ACES tonemapping for cinematic look
+tonemap/mode=2
+tonemap/exposure=0.95
+tonemap/white=5.5
+tonemap/contrast=1.15
 
-# Adjustment
+# Subtle color grading — desaturated, slightly cool
 adjustment/enabled=true
-adjustment/brightness=0.05
-adjustment/contrast=1.05
-adjustment/saturation=1.1
+adjustment/brightness=-0.02
+adjustment/contrast=1.08
+adjustment/saturation=0.85

@@ -6,8 +6,9 @@ class_name StateMachine
 # enter_state(), exit_state(), and physics_process(delta) / process(delta).
 # ---------------------------------------------------------------------------
 
-var current_state: Node = null
-set_current_state(value):
+var current_state: Node = null setget _set_current_state
+
+func _set_current_state(value: Node) -> void:
 	current_state = value
 
 signal state_changed(previous: Node, current: Node)

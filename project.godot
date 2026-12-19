@@ -3,7 +3,7 @@
 [application]
 
 config/name="belial"
-run/main_scene="res://world/vr_training_ground/vr_training_ground.tscn"
+run/main_scene="res://world/menu/main_menu.tscn"
 config_features=PackedStringArray("4.8", "Forward Plus")
 config_icon="res://icon.svg"
 

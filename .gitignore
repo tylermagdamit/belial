@@ -27,3 +27,8 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Godot-generated script class UIDs (can be regenerated)
+*.gd.uid
+*.tscn.uid
+*.tres.uid
