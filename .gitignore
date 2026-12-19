@@ -1,0 +1,29 @@
+# Godot 4.x project .gitignore
+
+# Imported assets (generated)
+.import/
+
+# Exported templates / builds
+export/
+build/
+*.exe
+*.app
+*.pck
+*.zip
+
+# Editor settings / local paths (user-specific)
+.godot/
+_user_settings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
